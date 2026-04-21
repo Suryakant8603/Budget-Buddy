@@ -2,13 +2,13 @@
   "name": "budget-buddy",
   "version": "1.0.0",
   "description": "A simple budget tracking application",
-  "main": "server/index.js",
+  "main": "backend/index.js",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "server": "cd server && npm run dev",
-    "client": "cd client && npm run dev",
-    "build": "cd client && npm run build",
-    "start": "cd server && npm start"
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
   },
   "keywords": ["budget", "tracker", "mern"],
   "author": "",
